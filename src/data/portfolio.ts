@@ -28,7 +28,7 @@ export const portfolio: PortfolioData = {
       title: 'FocusFlow',
       description: 'Personal task manager with auth, CRUD, and status filters.',
       tech: ['React', 'Node.js', 'Prisma', 'Express'],
-      github: 'https://github.com/AAIN1660/VibeCodeing_Module12_Project1.git',
+      github: 'https://github.com/AAIN1660/Portfolio.git',
       live: 'https://your-focusflow.vercel.app',
     },
     {
